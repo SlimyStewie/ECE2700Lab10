@@ -22,10 +22,14 @@
 
 module VendingFSM(
     input wire clk,
-    input wire reset,
-    input wire nickel,
-    input wire dime,
-    input dispense,
-    input value[3:0]
+    input wire reset
+    
     );
+    
+    
+    reg [1:0] state, next_state;
+    
+    
 endmodule
+
+
